@@ -1,5 +1,13 @@
 # Changelog
 
+## [1.0.2](https://github.com/kieksme/mcp-enhancv/compare/1.0.1...1.0.2) (2026-11-30)
+
+
+### Fixed
+
+* **deps:** Bump zod from 4.6.5 to 4.6.6 ([#19](https://github.com/kieksme/mcp-enhancv/issues/19)) ([52113f3](https://github.com/kieksme/mcp-enhancv/commit/52113f35d7c0ea6538e74fd01f38e12e3404e722))
+* **deps:** Bump zod from 4.6.6 to 4.6.7 ([#28](https://github.com/kieksme/mcp-enhancv/issues/28)) ([13f4299](https://github.com/kieksme/mcp-enhancv/commit/13f42992d458a8914cf048dd897625e20b8ef0ea))
+
 ## [1.0.1](https://github.com/kieksme/mcp-enhancv/compare/1.0.0...1.0.1) (2026-10-08)
 
 
