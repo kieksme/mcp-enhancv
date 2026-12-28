@@ -1,5 +1,12 @@
 # Changelog
 
+## [1.0.3](https://github.com/kieksme/mcp-enhancv/compare/1.0.2...1.0.3) (2026-12-28)
+
+
+### Fixed
+
+* **deps:** Bump @modelcontextprotocol/server from 2.3.1 to 2.4.0 ([#32](https://github.com/kieksme/mcp-enhancv/issues/32)) ([817d9ee](https://github.com/kieksme/mcp-enhancv/commit/817d9eed5ecb8bc20e14318340c2ff5fd7984237))
+
 ## [1.0.2](https://github.com/kieksme/mcp-enhancv/compare/1.0.1...1.0.2) (2026-11-30)
 
 
