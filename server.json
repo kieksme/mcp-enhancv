@@ -8,12 +8,12 @@
     "source": "github"
   },
   "websiteUrl": "https://github.com/kieksme/mcp-enhancv#readme",
-  "version": "1.0.2",
+  "version": "1.0.3",
   "packages": [
     {
       "registryType": "npm",
       "identifier": "@kieksme/enhancv-mcp",
-      "version": "1.0.2",
+      "version": "1.0.3",
       "runtimeHint": "npx",
       "transport": {
         "type": "stdio"
