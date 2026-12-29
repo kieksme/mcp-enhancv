@@ -19,7 +19,7 @@ permissions:
 
 jobs:
   validate:
-    runs-on: ubuntu-latest
+    runs-on: { group: homelab-public }
     steps:
       - uses: actions/checkout@v7
         with:
@@ -65,7 +65,7 @@ jobs:
 
   publish-github:
     needs: validate
-    runs-on: ubuntu-latest
+    runs-on: { group: homelab-public }
     permissions:
       contents: read
       packages: write
@@ -94,7 +94,7 @@ jobs:
   # because the registry checks `mcpName` in the published package.json.
   publish-registry:
     needs: publish-npm
-    runs-on: ubuntu-latest
+    runs-on: { group: homelab-public }
     permissions:
       contents: read
       id-token: write # GitHub OIDC login for mcp-publisher

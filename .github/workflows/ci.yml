@@ -15,7 +15,7 @@ concurrency:
 jobs:
   check:
     name: Node ${{ matrix.node }}
-    runs-on: ubuntu-latest
+    runs-on: { group: homelab-public }
     strategy:
       fail-fast: false
       matrix:
@@ -38,7 +38,7 @@ jobs:
 
   container:
     name: Container
-    runs-on: ubuntu-latest
+    runs-on: { group: homelab-public }
     steps:
       - uses: actions/checkout@v7
       - name: Build image
