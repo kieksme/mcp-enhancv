@@ -308,3 +308,7 @@ Everything except the official registry (automated) needs a maintainer to sign i
 ## License
 
 GPL-3.0-or-later, see [LICENSE](LICENSE). Enhancv is a trademark of its owner; this project is an independent integration and is not affiliated with or endorsed by Enhancv.
+
+## Homelab CI runners
+
+General CI jobs run in the `homelab-public` organization runner group. Public repositories never use `homelab-private`. Existing private deployment boundaries are preserved. A matching online runner must be available; otherwise jobs queue. Publishing jobs with provider-specific runner requirements are reviewed separately.
